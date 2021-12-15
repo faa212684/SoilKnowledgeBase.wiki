@@ -1,0 +1,1 @@
+Welcome to the CULIGAN-TEN-PERCENT-STOCK-BOARD wiki!
